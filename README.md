@@ -15,7 +15,7 @@
 ## 🔗 Project Links
 
 - **Live Web App (Streamlit):** *(https://agrodoom-smart-crop-ai-yk3yhw5tzvjehiqxhcyhmd.streamlit.app/)*
-- **Demo Video (2-Min Walkthrough):** *(Paste your YouTube Unlisted / Google Drive link here)*
+- **Demo Video (2-Min Walkthrough):** *(https://drive.google.com/file/d/1lTD6LMn30zmaa2cfNFulMxCXqA_4DZ4j/view?usp=drive_link)*
 - **Presentation (PDF):** *(Optional: link or filename in repo)*
 
 ---
